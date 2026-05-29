@@ -50,6 +50,6 @@ cmake --build .
 4: Divide
 0: Exit
 Enter your choice: 1
-What is 34 + 20? (You have 10 seconds): 54
+What is 34 + 20 ? (You have 10 seconds): 54
 Correct answer!
 ```
